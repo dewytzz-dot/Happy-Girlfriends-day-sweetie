@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Love ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Background container for floating hearts animation -->
+    <div id="heart-bg-container"></div>
+
+    <!-- Main Glass Card Container -->
+    <div class="container">
+        <h1>𝓣𝓸 𝓜𝔂 𝓑𝓮𝓪𝓾𝓽𝓲𝓯𝓾𝓵 𝓖𝓲𝓻𝓵𝓯𝓻𝓲𝓮𝓷𝓭..... ❤️</h1>
+        <p>𝘛𝘩𝘢𝘯𝘬 𝘺𝘰𝘶 𝘧𝘰𝘳 𝘣𝘦𝘪𝘯𝘨 𝘵𝘩𝘦 𝘳𝘦𝘢𝘴𝘰𝘯 𝘣𝘦𝘩𝘪𝘯𝘥 𝘴𝘰 𝘮𝘢𝘯𝘺 𝘰𝘧 𝘮𝘺 𝘴𝘮𝘪𝘭𝘦𝘴. 💕</p>
+
+        <div class="photo-section">
+            <!-- Round photo -->
+            <img src="assets/images/love.jpg" alt="Our Memory" class="love-photo">
+            
+            <!-- Action Buttons -->
+            <div class="action-buttons">
+                <button onclick="openLetter()">Click To Open 💌</button>
+                <button onclick="playMusic()">Play Music 🎵</button>
+            </div>
+        </div>
+
+        <!-- Background Music -->
+        <audio id="bg-music" loop>
+            <source src="assets/music/song.mp3" type="audio/mp3">
+        </audio>
+    </div>
+
+    <!-- Fullscreen Loading Overlay -->
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="loader-content">
+            <div class="heart-spinner">💖</div>
+            <p>Opening letter...</p>
+        </div>
+    </div>
+
+    <!-- Fullscreen Letter Popup Overlay -->
+    <div class="letter-popup" id="letterPopup">
+        <!-- Container for floating tulips behind the letter -->
+        <div id="tulip-popup-container"></div>
+
+        <span onclick="closeLetter()">✖</span>
+        <img src="assets/images/letter.jpg" alt="My Letter">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
